@@ -7,8 +7,8 @@
     <meta name="referrer" content="no-referrer" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://dsvjuvryxbjtbsaqjpoi.supabase.co; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'" />
     <title>KBM Secure Document Viewer</title>
-    <script type="module" crossorigin src="/it-outsourcing-kuwait/document-viewer/assets/index-8tvXdhrT.js"></script>
-    <link rel="stylesheet" crossorigin href="/it-outsourcing-kuwait/document-viewer/assets/index-BKzlXk_K.css">
+    <script type="module" crossorigin src="/it-outsourcing-kuwait/document-viewer/assets/index-B7rnwUfF.js"></script>
+    <link rel="stylesheet" crossorigin href="/it-outsourcing-kuwait/document-viewer/assets/index-CD1P4MXf.css">
   </head>
   <body>
     <main class="viewer-shell">
@@ -29,6 +29,15 @@
           <small id="progress-detail">The document remains on the KBM computer until the secure courier prepares this temporary copy.</small>
         </div>
 
+        <div id="ready-region" class="ready-region" role="status" hidden>
+          <strong>Your document is ready.</strong>
+          <p>If it does not display in a new tab, use Download a copy. The private link expires after ten minutes.</p>
+          <div class="ready-actions">
+            <a id="open-document-link" class="primary-button" href="#" target="_blank" rel="noopener noreferrer">Open document</a>
+            <a id="download-document-link" class="secondary-button" href="#" target="_blank" rel="noopener noreferrer">Download a copy</a>
+          </div>
+        </div>
+
         <div id="error-region" class="error-region" hidden>
           <strong>The document could not be opened.</strong>
           <p id="error-message"></p>
@@ -43,4 +52,3 @@
     </main>
   </body>
 </html>
-

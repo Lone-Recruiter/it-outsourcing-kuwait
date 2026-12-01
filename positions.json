@@ -951,30 +951,28 @@
     "salary": "1,800 KWD / Month",
     "location": "Kuwait",
     "status": "Hiring commences immediately after passing and being accepted, taking Notice Period into account",
-    "overview": "We are seeking an IBM Safer Payments Technical Consultant to configure, develop, implement, integrate, and support fraud prevention and transaction-monitoring solutions for banking and financial services environments.",
+    "overview": "We are seeking an experienced banking-fraud technology consultant to strengthen fraud prevention across banking and payment channels. The role focuses on fraud-rule development, transaction monitoring, integrating fraud tools with banking systems, and delivering technical enhancements. FICO Falcon Fraud Manager experience is required; IBM Safer Payments experience is an advantage.",
     "responsibilities": [
-      "Configure, develop, implement, and provide technical support for IBM Safer Payments.",
-      "Develop and optimize fraud-detection rules, risk indicators, and transaction monitoring.",
-      "Integrate IBM Safer Payments with banking systems, APIs, payment platforms, and external data sources.",
-      "Develop fraud-prevention enhancements, automation workflows, and transaction-profiling solutions.",
-      "Troubleshoot, test, deploy, and optimize system performance and prepare technical documentation.",
-      "Provide BAU support, including incident resolution, system maintenance, and operational enhancements.",
-      "Collaborate with banking IT, fraud-prevention, and business teams.",
-      "Provide technical knowledge transfer and support to internal teams."
+      "Develop and enhance fraud-detection rules, risk indicators, transaction monitoring, and behavioral-analysis capabilities.",
+      "Integrate fraud-prevention platforms with banking applications, APIs, transaction-processing systems, and external data sources.",
+      "Implement fraud-prevention capabilities, automation workflows, transaction profiling, and system enhancements.",
+      "Support troubleshooting, testing, deployment, and ongoing technical support for fraud-prevention tools.",
+      "Prepare technical documentation and provide knowledge transfer to technical teams.",
+      "Collaborate with banking, fraud-prevention, and IT teams to improve fraud controls."
     ],
     "qualifications": [
-      "Hands-on experience in IBM Safer Payments configuration, development, implementation, and technical support.",
-      "Experience developing, configuring, and optimizing fraud-detection rules, risk indicators, and transaction monitoring.",
-      "Strong understanding of banking operations, card payments, ATM/POS transactions, digital banking, and fraud prevention.",
-      "Experience integrating IBM Safer Payments with banking systems, APIs, payment platforms, and external data sources.",
-      "Ability to develop and implement fraud-prevention enhancements, automation workflows, and transaction-profiling solutions.",
-      "Experience in system troubleshooting, testing, deployment, performance optimization, and technical documentation.",
-      "Ability to provide BAU support, including incident resolution, system maintenance, and operational enhancements.",
-      "Experience collaborating with banking IT, fraud-prevention, and business teams.",
-      "Ability to provide technical knowledge transfer and support to internal teams."
+      "Minimum 6 years of professional experience in banking and/or fraud prevention.",
+      "Minimum 5 years of software/application development experience.",
+      "Minimum 3 years of hands-on experience with fraud detection or prevention tools.",
+      "Minimum 5 years of hands-on experience with FICO Falcon Fraud Manager.",
+      "Experience developing and enhancing fraud-detection rules, risk indicators, transaction monitoring, and behavioral analysis.",
+      "Good understanding of banking transactions, card payments, ATM/POS, digital banking channels, and fraud-prevention processes.",
+      "Experience integrating fraud-prevention tools with banking applications, APIs, transaction-processing systems, and external data sources.",
+      "Ability to implement new fraud-prevention capabilities, automation workflows, transaction profiling, and system enhancements.",
+      "Experience supporting troubleshooting, testing, deployment, documentation, and knowledge transfer to technical teams."
     ],
     "preferredSkills": [
-      "Previous IBM Safer Payments implementation or support experience within a banking or financial-services environment."
+      "IBM Safer Payments experience is a plus, particularly integration with banking applications, APIs, transaction-processing systems, and external data sources."
     ],
     "emailSubject": "IBM Safer Payments Technical Consultant",
     "active": true
